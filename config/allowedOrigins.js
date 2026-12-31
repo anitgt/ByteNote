@@ -4,4 +4,4 @@ const allowedOrigins = [
     'https:ByteNote.com'
 ]
 
-module.export = allowedOrigins
+module.exports = allowedOrigins
