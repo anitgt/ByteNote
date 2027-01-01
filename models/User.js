@@ -10,7 +10,7 @@ const userSchema = new mongoose.Schema({
         required: true
     },
     roles: [{
-        type: string,
+        type: String,
         default: "Customer",
     }],
     active: {
